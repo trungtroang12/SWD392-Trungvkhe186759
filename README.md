@@ -47,16 +47,3 @@ J1.S.P0071.docx
 ### Chạy chương trình
 
 Mở repository bằng Visual Studio Code, mở `src/app/Main.java` và chọn **Run Java**.
-
-Cũng có thể biên dịch và chạy bằng terminal:
-
-```powershell
-javac -encoding UTF-8 -d out (Get-ChildItem -Recurse src -Filter *.java).FullName
-java -cp out app.Main
-```
-
-Hoặc sử dụng Apache Ant:
-
-```powershell
-ant run
-```
