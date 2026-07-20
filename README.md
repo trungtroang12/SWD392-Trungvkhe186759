@@ -30,7 +30,7 @@ SWD392-Trungvkhe186759
 │       ├── TaskRepository.java
 │       └── InMemoryTaskRepository.java
 ├── SWD392_Reports
-│   └── J1_SP0071_Project.docx
+│   └── Course-Project-Report.docx
 ├── run.bat
 ├── build.xml
 ├── manifest.mf
