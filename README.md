@@ -14,25 +14,28 @@
 ### Cấu trúc repository
 
 ```text
-src
-├── app
-│   └── Main.java
-├── model
-│   └── Task.java
-├── view
-│   └── TaskManagementView.java
-├── controller
-│   └── TaskController.java
-├── service
-│   └── TaskService.java
-└── repository
-    ├── TaskRepository.java
-    └── InMemoryTaskRepository.java
-.gitignore
-README.md
-build.xml
-manifest.mf
-J1.S.P0071.docx
+SWD392-Trungvkhe186759
+├── src
+│   ├── app
+│   │   └── Main.java
+│   ├── model
+│   │   └── Task.java
+│   ├── view
+│   │   └── TaskManagementView.java
+│   ├── controller
+│   │   └── TaskController.java
+│   ├── service
+│   │   └── TaskService.java
+│   └── repository
+│       ├── TaskRepository.java
+│       └── InMemoryTaskRepository.java
+├── SWD392_Reports
+│   └── J1_SP0071_Project.docx
+├── run.bat
+├── build.xml
+├── manifest.mf
+├── README.md
+└── .gitignore
 ```
 
 ### Trách nhiệm các package
@@ -46,4 +49,4 @@ J1.S.P0071.docx
 
 ### Chạy chương trình
 
-Mở repository bằng Visual Studio Code, mở `src/app/Main.java` và chọn **Run Java**.
+Mở repository bằng Visual Studio 2026 và chạy file `run.bat` để khởi động chương trình.
